@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
+<<<<<<< HEAD
     <option name="sdkName" value="Python 3.13 (Hometask6)" />
+=======
+    <option name="sdkName" value="Python 3.13 (Lesson 2-2)" />
+>>>>>>> 742a394f92f364a8a55e01ed9591997ec49c097f
   </component>
 </project>
